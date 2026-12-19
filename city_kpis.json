@@ -1,0 +1,14 @@
+{
+  "Bengaluru": {
+    "total_orders": 1,
+    "delivered_orders": 1,
+    "cancelled_orders": 0,
+    "average_delivery_minutes": 40.0
+  },
+  "Hyderabad": {
+    "total_orders": 3,
+    "delivered_orders": 2,
+    "cancelled_orders": 1,
+    "average_delivery_minutes": 35.0
+  }
+}
